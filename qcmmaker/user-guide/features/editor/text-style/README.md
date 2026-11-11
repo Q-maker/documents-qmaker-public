@@ -1,17 +1,17 @@
 # Style quiz text
 
-Use text formatting to emphasize a keyword, distinguish an instruction, or highlight an important part of an explanation. **You can format question text, each answer proposal, and the text inside the correction-comment editing dialog.** Formatting is also available in supported quiz-information fields.
+Use text formatting to emphasize a keyword, distinguish an instruction, or highlight an important part of an explanation. **You can format question text, each answer proposal, correction comments, and the quiz description.** Use these styles to make both the instructions before play and the explanations after an answer easier to read.
 
 ## How to access
 
-Open a quiz → **Edit questions** → long-press the text you want to format → **Format**. For quiz information, open **Edit information**, then edit the desired text field.
+Open a quiz → **Edit questions** → long-press the text you want to format → **Format**. For the quiz description, open **Edit information**, then tap the description or its pencil.
 
 | Text to format | Where to select it |
 |---|---|
 | Question wording | In the large question field at the top of the editor. |
 | An answer proposal | Directly in that answer's text field. Each proposal can have its own formatting. |
 | Correction comment | Open **Add a comment**, or the pencil on an existing comment, then select text inside the dialog. |
-| Quiz information | Open the desired information-editing dialog and select text in a compatible field. |
+| Quiz description | Open **Edit information**, then tap the description or its pencil and select text inside the **Questionnaire Description** dialog. |
 
 ## Select text and open formatting
 
@@ -36,7 +36,7 @@ Open a quiz → **Edit questions** → long-press the text you want to format �
 
 Tap an active bold, italic, or underline action again to remove that style. Some actions may appear in the toolbar overflow menu on smaller screens.
 
-Finish with the toolbar back/done control. In a comment or information dialog, confirm that dialog too, then save the quiz. Preview or play it to check readability, especially when using text and highlight colors.
+Finish with the toolbar back/done control. For a correction comment, confirm the dialog and save the quiz. For the quiz description, tap **Apply** in its dialog to save the change. Preview or play it to check readability, especially when using text and highlight colors.
 
 ## Format an answer proposal
 
@@ -67,6 +67,24 @@ Repeat for other proposals as needed: styling one answer does not apply the same
 
 Use this to emphasize a correction keyword, a reason, or a point to review. Closing the formatting toolbar alone does not replace confirming the comment dialog and saving the quiz.
 
+## Format the quiz description
+
+<p align="center">
+  <img src="assets-en/description-format-menu.png" alt="Format action on selected text in the quiz description dialog" width="360" />
+  <img src="assets-en/description-format-toolbar.png" alt="Description formatting toolbar with a selected word in bold" width="360" />
+</p>
+
+1. Open the quiz and choose **Edit information**.
+2. Tap the description or the pencil beside it to open **Questionnaire Description**.
+3. Enter your description, then long-press a word and adjust the selection handles.
+4. Tap **Format**. The formatting toolbar replaces the dialog header: use bold, italic, underline, text color, or highlight to emphasize the selected passage.
+5. Close the toolbar with its **Done** control (the cross on the left), then tap **Apply** to save the description. Closing the toolbar alone does not save it; **Cancel** discards the dialog changes.
+6. Tap **Preview** to check how the description reads before the quiz starts. For a long description, use **Read more** to view the full text.
+
+For example, emphasize the quiz objective or an instruction learners should read before starting. Keep enough contrast for colored text to remain readable.
+
+See [Edit quiz information](../../create-quiz/edit-information.md) for the other quiz settings.
+
 ## Notes
 
 Select the intended words before applying a style. Formatting does not change which answers are correct. A premium access prompt may appear when you request a formatting action; follow the access options shown by the app.
@@ -76,4 +94,4 @@ Select the intended words before applying a style. Formatting does not change wh
 
 ---
 
-© QmakerTech — Last updated: 2026-11-09
+© QmakerTech — Last updated: 2026-11-11

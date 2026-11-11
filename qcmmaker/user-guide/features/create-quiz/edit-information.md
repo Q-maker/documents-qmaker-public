@@ -18,10 +18,22 @@ Tap the pencil beside a row to edit it.
 | Title | Names the quiz | Use a specific title rather than a generic file name. |
 | Topic | Groups the subject name, icon, and short explanation | State the domain being tested, such as geography or safety. |
 | Knowledge level | Indicates the intended level or audience | Match it to the difficulty of the questions. |
-| Description | Explains the purpose and content before play | Mention the goal, scope, and any useful instructions. |
+| Description | Explains the purpose and content before play | Mention the goal, scope, and useful instructions; format key passages to make them stand out. |
 | Scoring policy | Explains how answers earn points | Check that it matches questions with multiple correct answers. |
 
 The quiz file name and the visible quiz title serve different purposes: the file name helps you find the `.qcm` file, while the title is part of the quiz content shown to learners.
+
+## Style the description
+
+<p align="center">
+  <img src="../editor/text-style/assets-en/description-format-toolbar.png" alt="Bold text in the quiz description editing dialog" width="360" />
+</p>
+
+Tap the description or its pencil to open **Questionnaire Description**. Long-press the passage you want to style, then tap **Format**. The dialog toolbar offers bold, italic, underline, text color, and highlight.
+
+Close the formatting toolbar, then tap **Apply** to save the description. **Cancel** discards the dialog changes. Use **Preview**, then **Read more** for a long description, to check the learner-facing result.
+
+See [Style quiz text — quiz description](../editor/text-style/README.md#format-the-quiz-description) for the full steps and selection-menu screenshot.
 
 ## Configure a play session
 
@@ -47,9 +59,13 @@ Not every setting changes every play mode. For example, a timing value matters o
 
 - [Create a custom scoring policy](scoring-policy/README.md) to adjust points and penalties.
 - [Add background music](background-music/README.md) for the whole quiz.
-- [Style quiz text](../editor/text-style/README.md) in supported information fields.
+- [Style quiz text](../editor/text-style/README.md) in the quiz description, questions, answers, and comments.
 - Tap **EDIT QUESTIONS** to [create or modify questions](../editor/README.md).
 - Tap **PREVIEW** to see the learner-facing quiz information.
 - Use the play action to test the current configuration.
 
 **Next:** [choose a question type and add the first question](../editor/question-types/README.md).
+
+---
+
+© QmakerTech — Last updated: 2026-11-11

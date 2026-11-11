@@ -1,6 +1,6 @@
 # Modifier les informations du quiz
 
-Pour aller plus loin : [créez un barème personnalisé](scoring-policy/README-fr.md), [ajoutez un fond sonore](background-music/README-fr.md) ou [mettez en forme les champs textuels compatibles](../editor/text-style/README-fr.md).
+Pour aller plus loin : [créez un barème personnalisé](scoring-policy/README-fr.md), [ajoutez un fond sonore](background-music/README-fr.md) ou [mettez en forme la description du quiz](../editor/text-style/README-fr.md).
 
 > Les captures montrent le quiz Demo avec l'interface en anglais.
 
@@ -22,10 +22,22 @@ Touchez le crayon placé à côté d'une ligne pour la modifier.
 | Titre | Nomme le quiz | Préférez un titre précis à un nom générique. |
 | Sujet | Définit le domaine, son icône et sa courte présentation | Indiquez le thème réellement évalué. |
 | Niveau de connaissance | Présente le public ou la difficulté attendue | Faites-le correspondre au niveau des questions. |
-| Description | Explique l'objectif avant le démarrage | Mentionnez le but, le périmètre et les consignes utiles. |
+| Description | Explique l'objectif avant le démarrage | Mentionnez le but, le périmètre et les consignes utiles ; mettez en forme les passages essentiels pour les faire ressortir. |
 | Politique de notation | Explique comment les réponses rapportent des points | Vérifiez-la pour les questions ayant plusieurs bonnes réponses. |
 
 Le nom du fichier et le titre du quiz sont distincts : le premier sert à retrouver le fichier `.qcm`, tandis que le second fait partie du contenu présenté aux participants.
+
+## Mettre en forme la description
+
+<p align="center">
+  <img src="../editor/text-style/assets-en/description-format-toolbar.png" alt="Texte en gras dans le dialogue de description du quiz, interface en anglais" width="360" />
+</p>
+
+Touchez la description ou son crayon pour ouvrir son dialogue d'édition. Faites un appui long sur le passage souhaité, puis touchez **Format**. La barre du dialogue propose le gras, l'italique, le soulignement, la couleur du texte et le surlignage.
+
+Fermez la barre de mise en forme, puis touchez **Appliquer / Apply** pour enregistrer la description. **Annuler / Cancel** abandonne les modifications du dialogue. Utilisez **Aperçu / Preview**, puis **Lire la suite / Read more** pour une description longue, afin de contrôler le résultat présenté au participant.
+
+Consultez [Mise en forme du texte — description du quiz](../editor/text-style/README-fr.md#mettre-en-forme-la-description-du-quiz) pour les étapes détaillées et la capture du menu de sélection.
 
 ## Configurer une session
 
@@ -54,3 +66,7 @@ Un réglage peut ne pas influencer tous les modes. Testez toujours le quiz dans 
 - Lancez le quiz pour vérifier les réglages.
 
 **Étape suivante :** [choisir un type et ajouter une question](../editor/question-types/README-fr.md).
+
+---
+
+© QmakerTech — Dernière mise à jour : 2026-11-11
