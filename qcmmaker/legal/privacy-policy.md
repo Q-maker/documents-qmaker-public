@@ -16,9 +16,10 @@ Privacy Policy.
 
 ## 1. Information Collection and Use
 
-For a better experience while using our Service, we may require you to provide us with certain
-personally identifiable information, including but not limited to your name, phone number, and postal
-address. The information that we collect will be used to contact or identify you.
+You may optionally add your name and email address to your quiz author profile to sign the quiz files
+you create. This profile does not create an account. These details are stored directly in the files
+you create on your device, not on our servers. They are shared with a third party only if you choose
+to share those files.
 
 ---
 
