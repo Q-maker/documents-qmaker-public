@@ -29,6 +29,7 @@ Use this section when you already know what you want to do with a quiz file.
   - [Read a shared `.qcm` file](sharing/read-a-shared-qcm-file.md)
   - [Share and open hosted quiz links](sharing/open-quiz-links.md)
 - [Bookmarks](bookmarks/README.md)
+  - [Play a bookmark](bookmarks/play-bookmark.md)
 - [Settings](settings/README.md)
   - [Quiz & player settings](settings/player/README.md)
   - [Workspace content settings](settings/workspace-content/README.md)

@@ -57,6 +57,7 @@ access.
     - [Read a shared `.qcm` file](features/sharing/read-a-shared-qcm-file.md)
     - [Share and open hosted quiz links](features/sharing/open-quiz-links.md)
   - [Bookmarks](features/bookmarks/README.md)
+    - [Play a bookmark](features/bookmarks/play-bookmark.md)
   - [Settings](features/settings/README.md)
     - [Quiz & player settings](features/settings/player/README.md)
     - [Workspace content settings](features/settings/workspace-content/README.md)
