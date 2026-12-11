@@ -5,8 +5,7 @@ retrouver, les réviser et les rejouer plus tard.
 
 ![Présentation des signets](images/bookmark-introduction.jpg)
 
-> Les captures actuelles montrent l’interface en anglais. Le fonctionnement
-> décrit reste identique lorsque QcmMaker affiche les commandes en français.
+> Certaines captures de l’ajout de questions montrent l’interface en anglais.
 
 Bon à savoir : un signet est un outil d’étude, pas une copie du quiz entier. Il
 vous ramène vers les questions choisies pour que vous vous concentriez sur
@@ -88,34 +87,42 @@ signet pourra recevoir plus tard des questions d’autres quiz.
 
 ## Ouvrir le gestionnaire de signets
 
-Ouvrez le menu latéral de l’accueil, puis choisissez **Mes signets**.
+Depuis l’accueil, ouvrez le menu latéral ☰, faites défiler jusqu’à
+**Informations**, puis touchez **Mes signets**.
 
-![Ouvrir les signets depuis le menu](images/drawer-bookmarks-entry.jpg)
+![Entrée Mes signets dans le menu latéral](assets-fr/drawer-bookmarks.png)
 
-Le gestionnaire liste vos signets. Chaque élément indique combien de questions
-peuvent être jouées, depuis combien de quiz, et vous avertit lorsque certains de
-ses quiz demandent votre attention.
+![Gestionnaire avec trois signets, leurs compteurs et leurs boutons de lecture](assets-fr/bookmark-manager.png)
 
-![Gestionnaire de signets](images/bookmark-activity.png)
+Sur chaque ligne, utilisez la commande qui correspond à votre objectif.
 
-Touchez un signet pour afficher ses **informations** : titre, description,
-nombre de questions et de quiz, questions jouables immédiatement et un rappel
-de [la façon de le jouer](play-bookmark-fr.md).
+- **Touchez le titre** pour consulter la description du signet et ses compteurs.
+- **Touchez le bouton de lecture** pour réviser. Dans l’exemple, le bouton de
+  **TestMe** affiche **2** et ouvre la liste des deux quiz jouables.
+- **Touchez le menu à droite** pour modifier le signet, revoir ses sources ou
+  [créer une session personnalisée](play-bookmark-fr.md#créer-une-session-personnalisée).
+
+![Informations du signet TestMe avec trois questions jouables réparties sur deux quiz](assets-fr/bookmark-info.png)
+
+La fiche distingue le total des questions enregistrées du nombre de questions
+**jouables**. Vous pouvez aussi lancer la lecture depuis le bouton **Jouer**
+de cette fiche.
 
 ## Gérer vos signets
 
-![Gestion des signets](images/bookmark-manager.jpg)
+![Menu d’un signet avec les commandes de gestion, de réparation et de session personnalisée](assets-fr/bookmark-menu.png)
 
 | Pour | Faites ceci |
 |---|---|
-| **Créer** un signet | Utilisez l’action d’ajout du gestionnaire, puis saisissez un titre et une description facultative. |
+| **Créer** un signet | Touchez l’icône de signet avec un **+**, en haut à droite, puis saisissez un titre et une description facultative. Touchez **Créer**. |
 | Le **renommer** ou **modifier sa description** | Ouvrez le menu de l’élément (⋮), puis **Renommer**. |
 | Le **vider** | Menu de l’élément, puis **Vider** : toutes les questions quittent le signet, le signet lui-même reste. |
 | Le **supprimer** | Menu de l’élément, puis **Supprimer**, et confirmez : le signet et son contenu disparaissent. |
 | **Réordonner** vos signets | Appuyez longuement sur un élément, puis faites-le glisser vers le haut ou le bas. |
+| **Créer une session personnalisée** | Ouvrez le menu du signet pour choisir les quiz et les réglages de la session. |
 | **Revoir ses quiz** | Menu de l’élément, puis **Revoir les sources (N à corriger)**, affiché quand des quiz demandent votre attention. |
 
-![Créer un signet](images/bookmark-add-dialog.png)
+![Formulaire de création avec un titre, une description facultative et le bouton Créer](assets-fr/bookmark-add.png)
 
 Ce que ces actions ne font jamais : vider ou supprimer un signet **ne supprime
 aucun quiz ni aucune question** de vos fichiers. Seul le signet est concerné.
@@ -130,12 +137,19 @@ correctement, ou que vous y répondez tout court.
 Un signet a besoin des fichiers de quiz d’où viennent ses questions. Si l’un
 d’eux est déplacé, supprimé, protégé ou n’est plus autorisé dans votre espace de
 travail, l’élément du signet affiche un avertissement et le quiz est signalé
-dans la liste du signet :
+dans la liste du signet. Ouvrez **Revoir les sources** dans le menu du signet,
+puis faites défiler la liste pour trouver les quiz signalés.
+
+![Quiz introuvable avec le bouton Réparer et quiz protégés avec le bouton Déverrouiller](assets-fr/quiz-unavailable.png)
+
+Dans cet exemple, **Réparer** ouvre le sélecteur de fichiers pour retrouver le
+quiz introuvable. **Déverrouiller** permet de saisir le mot de passe d’un quiz
+protégé.
 
 | Étiquette | Ce qui s’est passé | Ce que vous pouvez faire |
 |---|---|---|
 | **Fichier introuvable** | Le quiz n’est plus dans votre espace de travail (fichier déplacé ou supprimé, dossier retiré de l’espace de travail) | **Réparer** : choisissez à nouveau le fichier du quiz. QcmMaker vérifie qu’il s’agit bien du même quiz. |
-| **Accès perdu** | QcmMaker n’a plus le droit de lire le fichier | **Réautoriser** : accordez de nouveau l’accès au fichier ou à son dossier. |
+| **Accès perdu** | QcmMaker n’a plus le droit de lire le fichier | **Réautoriser** : choisissez de nouveau le fichier du quiz pour rétablir son accès. |
 | **Mot de passe** | Le quiz est protégé | **Déverrouiller** : saisissez le mot de passe du quiz. |
 | **Quiz modifié** | Le fichier du quiz a changé depuis l’enregistrement : certaines questions enregistrées n’y sont plus | Jouer : les questions encore présentes sont jouées. **Nettoyer** (bouton balai) : retirez les questions disparues du signet (voir ci-dessous). |
 | **Plus aucune question** | Aucune des questions enregistrées n’existe encore dans le quiz | Retirez le quiz du signet. |
@@ -156,8 +170,6 @@ Lorsque l’auteur d’un quiz le modifie et en supprime des questions, le signe
 garde ces questions. La ligne du quiz affiche alors **Quiz modifié** et indique
 combien de questions ne sont plus dans le quiz et combien restent jouables, par
 exemple « 1 question n’est plus dans le quiz · 13 jouables ».
-
-> [human] Capture à ajouter (`images/bookmark-quiz-modified.jpg`) : la ligne d’un quiz modifié dans le signet Skipped questions, avec son bouton balai.
 
 - **Le quiz reste jouable.** Les questions disparues sont simplement ignorées.
 - **Rien n’est retiré automatiquement.** Le même fichier peut revenir dans une

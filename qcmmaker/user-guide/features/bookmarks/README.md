@@ -79,34 +79,40 @@ same bookmark can receive questions from other quizzes later on.
 
 ## Open The Bookmark Manager
 
-Open the Home drawer, then choose **My Bookmarks**.
+From Home, open the drawer ☰, scroll to **Information**, and tap **My Bookmarks**.
 
-![Open bookmarks from the drawer](images/drawer-bookmarks-entry.jpg)
+![My Bookmarks in the Home drawer](assets-en/drawer-bookmarks.png)
 
-The Bookmark Manager lists your bookmark groups. Each item shows how many
-questions can be played, from how many quizzes, and warns you when some of its
-quizzes need your attention.
+![Bookmark Manager with three bookmarks, quiz counts, and play controls](assets-en/bookmark-manager.png)
 
-![Bookmark activity](images/bookmark-activity.png)
+Use the control on each row that matches what you want to do.
 
-Tap a bookmark to open its **information**: title, description, number of
-questions and quizzes, the questions that can be played right now, and a short
-reminder of [how to play it](play-bookmark.md).
+- **Tap the title** to see the bookmark description and counts.
+- **Tap the play control** to review. In this example, the **TestMe** button
+  shows **2** and opens the list of its two playable quizzes.
+- **Tap the menu on the right** to edit the bookmark, review its sources, or
+  [create a custom session](play-bookmark.md#create-a-custom-session).
+
+![TestMe information showing three playable questions across two quizzes](assets-en/bookmark-info.png)
+
+The information dialog shows the total saved question count and how many are
+**playable**. You can launch the bookmark with the **Play** button in this dialog.
 
 ## Manage Your Bookmarks
 
-![Bookmark manager](images/bookmark-manager.jpg)
+![Bookmark menu with options to manage it, review sources, and create a custom session](assets-en/bookmark-menu.png)
 
 | To | Do this |
 |---|---|
-| **Create** a bookmark | Use the add action of the Bookmark Manager, then enter a title and an optional description. |
+| **Create** a bookmark | Tap the bookmark icon with a **+** at the top right. Enter a title and an optional description, then tap **Create**. |
 | **Rename** it or **edit its description** | Open the item menu (⋮), then **Rename**. |
 | **Clear** it | Item menu, then **Clear**: every question leaves the bookmark, the bookmark itself stays. |
 | **Delete** it | Item menu, then **Delete**, and confirm: the bookmark and its content are removed. |
 | **Reorder** your bookmarks | Long press an item, then drag it up or down. |
+| **Create a custom session** | Use the bookmark menu to choose the quizzes and settings for your session. |
 | **Review its quizzes** | Item menu, then **Review sources (N to fix)**, shown when some quizzes need attention. |
 
-![Add bookmark](images/bookmark-add-dialog.png)
+![Bookmark form with a title, an optional description, and the Create button](assets-en/bookmark-add.png)
 
 What these actions never do: clearing or deleting a bookmark **does not delete
 any quiz or question** from your quiz files. Only the bookmark is affected.
@@ -120,12 +126,18 @@ all.
 
 A bookmark needs the quiz files its questions come from. If one of them is moved,
 deleted, protected, or no longer allowed in your workspace, the bookmark item
-shows a warning and the quiz is marked in the bookmark list:
+shows a warning and the quiz is marked in the bookmark list. Open **Review sources**
+from the bookmark menu, then scroll to the quizzes that need attention.
+
+![Missing quiz with a Repair button and password-protected quizzes with Unlock buttons](assets-en/quiz-unavailable.png)
+
+In this example, **Repair** opens the file picker so you can locate the missing
+quiz. **Unlock** lets you enter the password for a protected quiz.
 
 | Label | What happened | What you can do |
 |---|---|---|
 | **File not found** | The quiz is no longer in your workspace (file moved or deleted, folder removed from the workspace) | **Repair**: pick the quiz file again. QcmMaker checks that it really is the same quiz. |
-| **Access lost** | QcmMaker no longer has permission to read the file | **Re-allow**: grant access to the file or its folder again. |
+| **Access lost** | QcmMaker no longer has permission to read the file | **Re-allow**: select the quiz file again to restore access. |
 | **Password** | The quiz is protected | **Unlock**: enter the quiz password. |
 | **Quiz modified** | The quiz file changed since you bookmarked it: some of the bookmarked questions are no longer in it | Play: the questions still present are played. **Clean up** (broom button): remove the missing ones from the bookmark (see below). |
 | **No question left** | None of the bookmarked questions exists in the quiz anymore | Remove the quiz from the bookmark. |
@@ -145,8 +157,6 @@ When the author of a quiz edits it and deletes some questions, the bookmark stil
 holds those questions. The quiz row then shows **Quiz modified** and tells you
 how many questions are no longer in the quiz and how many can still be played,
 for example "1 question no longer in the quiz · 13 playable".
-
-> [human] Screenshot to add (`images/bookmark-quiz-modified.jpg`): a modified quiz row in the Skipped questions bookmark, with its broom button.
 
 - **The quiz stays playable.** The missing questions are simply skipped.
 - **Nothing is removed automatically.** The same file may come back in an older

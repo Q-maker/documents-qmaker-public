@@ -24,26 +24,27 @@ play:
 | Way                | What it plays                                                                        | When to use it                                                                         |
 |--------------------|--------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | **Quick play**     | The bookmarked questions of **one** quiz, with that quiz's settings                  | A focused review of one subject                                                        |
-| **Custom session** | Bookmarked questions of **several** quizzes mixed together, with settings you choose | A revision session across subjects, or a timed training with a set number of questions |
+| **Custom session** | Bookmarked questions from **one or more** quizzes, with settings you choose | A revision session across subjects, or a timed training with a set number of questions |
 
 Only the quizzes that can be read right now are played. A quiz that needs
 attention is left out until you repair it (see [Understand the warnings](#understand-the-warnings)).
 
 ## Play From The Bookmark Manager
 
-Open the Home drawer, choose **My Bookmarks**, then tap the **Play** button of a
-bookmark. What happens depends on its content:
+Open the Home drawer and choose **My Bookmarks**. Use the play control at the
+right of a row in the [Bookmark Manager](README.md#open-the-bookmark-manager).
+What happens depends on the contents of the bookmark.
 
 | The bookmark contains                         | Play does                                             |
 |-----------------------------------------------|-------------------------------------------------------|
 | One playable quiz offering one play mode      | Starts the session immediately                        |
 | One playable quiz offering several play modes | Asks which mode to use (Exam, Challenge…)             |
 | Several playable quizzes                      | Opens the bookmark sheet with the list of its quizzes |
-| No playable quiz yet                          | Opens the list of its quizzes so you can repair them  |
+| No playable quiz yet                          | The repair control opens the list of quizzes          |
 | No question at all                            | Tells you the bookmark is empty                       |
 
-While QcmMaker checks the quiz files ("Resolving sources…"), wait a moment
-before playing.
+An hourglass appears while QcmMaker checks the quiz files. Wait for the play
+control to appear.
 
 In the bookmark sheet, the **?** button at the top opens the bookmark
 information: what the bookmark contains, how many questions can be played and
@@ -51,35 +52,47 @@ a link back to this page.
 
 ## Quick Play One Quiz
 
-In the bookmark sheet, each quiz shows how many of its questions are
-bookmarked. Tap its **Play** button to start those questions only. If the quiz
-offers several play modes, choose one in the menu that opens.
+![TestMe sheet listing Demo and Just for fun with their play buttons](assets-en/quiz-list.png)
 
-> [human] Screenshot to add: the bookmark sheet with its list of quizzes.
+The sheet header summarizes the bookmark. The count on each row shows how many
+questions you will play from that quiz. For example, use the play button next
+to **Demo** to review the one saved question from that quiz.
+
+![Quick play menu with Exam and Challenge modes](assets-en/quick-play-mode.png)
+
+An arrow next to the play icon indicates that several modes are available.
+Choose a mode from the menu. If there is only one mode, play starts immediately.
 
 ## Create A Custom Session
 
-A custom session mixes the bookmarked questions of the quizzes you choose. Open
-it with **Create a custom session**, either at the bottom of the bookmark sheet
-or from the bookmark item menu (⋮).
+To choose your own settings or mix saved questions from several quizzes, tap
+**Create a custom session** at the bottom of the sheet. The same command is available from the
+[bookmark menu](README.md#manage-your-bookmarks).
 
 ### Step 1: select the quizzes
 
-Check the quizzes to include. **Select all** checks every playable quiz; the
-counter shows how many quizzes and questions you selected. With many quizzes, use
-the search field to find one by its title. Then tap **Next**.
+![Quiz selection showing two checked quizzes, three questions, and the Next button](assets-en/quiz-selection.png)
 
-> [human] Screenshot to add: the quiz selection step.
+Check the quizzes you want to include or use **Select all**. The counter updates
+as you check and uncheck quizzes. In this example, **Demo** and **Just for fun**
+provide three questions. On a long list, use search to find a quiz by title.
+Select at least one quiz, then tap **Next**.
 
 ### Step 2: set up the session
+
+![Session settings showing the selected quizzes, Exam mode, duration, and correction controls](assets-en/session-settings.png)
+
+The summary shows the selected quizzes, the question count, and the planned
+duration. This session has three questions from two quizzes and an automatic
+duration of 42 minutes.
 
 | Setting                   | Choices                                                                                                                                         |
 |---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Play mode**             | The modes offered by the selected quizzes, such as Exam or Challenge.                                                                           |
 | **Duration**              | **Automatic** (calculated from the selected quizzes), **Manual** (a duration you set) or **Unlimited** (no time pressure).                      |
 | **Correction display**    | **Immediate** (after each answer, only in modes that support it), **At the end**, or **Hidden**. The quiz author has the last word (see below). |
-| **Questions per session** | From 1 to all the available questions. When you choose fewer, QcmMaker picks them at random.                                                    |
-| **Smart Input**           | Adapts input hints while answering.                                                                                                             |
+| **Questions per session** | Drag the slider or tap the count to enter a number. When you choose fewer questions than the total, QcmMaker picks them at random.                                                    |
+| **Smart input enable**           | Adapts input hints while answering.                                                                                                             |
 
 **The quiz author decides how much correction you can see.** A custom session
 never shows more correction than its quizzes allow when you play them on their
@@ -90,23 +103,28 @@ own:
 - if a selected quiz shows the correction **only at the end**, **Immediate** is
   locked.
 
-Locked options show a padlock, and a note names the quiz concerned. When you
+Locked options show a padlock. When a quiz restricts correction, a note names
+that quiz. The screenshot also shows that **Exam** mode disables **Immediate**. When you
 select several quizzes, the strictest one applies. Deselect that quiz to get the
 other options back.
 
-The summary at the top tells you what you will play, for example "10 random
-questions out of 18 · 3 quizzes · ≈ 8 min". QcmMaker remembers your settings for
-the next session of the same bookmark.
+Scroll down to find the question count slider and the **Smart input enable**
+switch.
 
-> [human] Screenshot to add: the session settings step.
+![Lower session settings showing the question count slider, Smart Input, and the Start button](assets-en/session-options.png)
+
+QcmMaker remembers the settings you start with for the next session of the same
+bookmark.
 
 ### Step 3: start
 
 Tap **Start**. Use **Previous** to go back to the quiz selection without losing
 your choices.
 
-If the bookmark has only one playable quiz, the sheet opens directly on the
-session settings.
+If one quiz is playable and none needs attention, **Create a custom session**
+in the bookmark menu opens the session settings immediately. If any quizzes
+need attention, the selection step opens first. You can continue with the
+available quiz.
 
 ## Play From A Quiz Preview
 
@@ -121,6 +139,12 @@ quiz that belong to the selected bookmarks are played.
 ![Bookmark chooser](images/bookmark-chooser.jpg)
 
 ## Understand The Warnings
+
+![Sheet warning showing 70 of 81 questions playable and three quizzes needing attention](assets-en/source-warning.png)
+
+The banner shows how many quizzes need attention. In this example, 11 questions
+are set aside and the other 70 are still available. Scroll down the list to
+find the repair actions.
 
 | You see                     | Meaning                                              | What to do                                                               |
 |-----------------------------|------------------------------------------------------|--------------------------------------------------------------------------|
