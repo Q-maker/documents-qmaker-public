@@ -108,6 +108,8 @@ that quiz. The screenshot also shows that **Exam** mode disables **Immediate**. 
 select several quizzes, the strictest one applies. Deselect that quiz to get the
 other options back.
 
+![Correction display with Immediate locked and a note naming Pet quiz, whose author shows the correction only at the end](assets-en/session-author-correction.png)
+
 Scroll down to find the question count slider and the **Smart input enable**
 switch.
 
@@ -131,12 +133,12 @@ available quiz.
 You can also start from a quiz: on its preview page, use the bookmark action to
 list the bookmarks that contain questions from this quiz.
 
-![Preview bookmark list](images/preview-bookmark-list.jpg)
+![Quiz preview with the bookmark action highlighted in the top bar](assets-en/preview-bookmark-action.png)
 
 Select one or several bookmarks, then tap **Play**: only the questions of this
 quiz that belong to the selected bookmarks are played.
 
-![Bookmark chooser](images/bookmark-chooser.jpg)
+![Play bookmarks dialog listing Before the exam and Skipped questions](assets-en/bookmark-chooser.png)
 
 ## Understand The Warnings
 

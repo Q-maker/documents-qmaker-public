@@ -5,8 +5,6 @@ retrouver, les réviser et les rejouer plus tard.
 
 ![Présentation des signets](images/bookmark-introduction.jpg)
 
-> Certaines captures de l’ajout de questions montrent l’interface en anglais.
-
 Bon à savoir : un signet est un outil d’étude, pas une copie du quiz entier. Il
 vous ramène vers les questions choisies pour que vous vous concentriez sur
 l’essentiel pendant vos révisions.
@@ -54,16 +52,17 @@ conserver.
 
 ### Pendant une partie en mode Challenge
 
-Utilisez l’action de signet de l’écran de question pour enregistrer la question
-en cours.
+Quand une question vient d’être corrigée, touchez l’icône de signet en bas à
+droite de l’écran pour l’enregistrer.
 
-![Ajouter une question en mode Challenge](images/add-from-challenge.jpg)
+![Question corrigée en mode Challenge avec l’icône de signet en bas à droite](assets-fr/add-from-challenge.png)
 
 ### Pendant la correction
 
-Vous pouvez aussi ajouter une question en consultant la correction d’un test.
+Vous pouvez aussi ajouter une question en consultant la correction d’un test :
+touchez l’icône de signet dans la barre du haut.
 
-![Ajouter une question pendant la correction](images/add-from-correction.jpg)
+![Correction d’un test avec l’icône de signet dans la barre du haut](assets-fr/add-from-correction.png)
 
 La correction est le bon moment pour enregistrer les questions ratées, passées
 ou à revoir avant la prochaine tentative.
@@ -75,8 +74,11 @@ La fenêtre **Ajouter aux signets** liste vos signets :
 1. Cochez chaque signet auquel la question doit appartenir. Une question peut
    figurer dans plusieurs signets à la fois.
 2. Décochez un signet pour en retirer la question.
-3. Aucun signet ne convient ? Utilisez **Créer un signet** : donnez-lui un titre
-   et, si vous le souhaitez, une description qui rappelle son but.
+3. Aucun signet ne convient ? Touchez **Ajouter** une nouvelle entrée (**Créer
+   un signet** la toute première fois) : donnez-lui un titre et, si vous le
+   souhaitez, une description qui rappelle son but.
+
+![Fenêtre Ajouter aux signets avec le signet Before the exam coché](assets-fr/bookmark-adder.png)
 
 Une fois la question enregistrée, le signet est relié au quiz d’origine. Le même
 signet pourra recevoir plus tard des questions d’autres quiz.
@@ -154,8 +156,42 @@ protégé.
 | **Quiz modifié** | Le fichier du quiz a changé depuis l’enregistrement : certaines questions enregistrées n’y sont plus | Jouer : les questions encore présentes sont jouées. **Nettoyer** (bouton balai) : retirez les questions disparues du signet (voir ci-dessous). |
 | **Plus aucune question** | Aucune des questions enregistrées n’existe encore dans le quiz | Retirez le quiz du signet. |
 
-Vous pouvez aussi **retirer** un quiz du signet lorsque ses questions ne vous
-servent plus ; l’action **Annuler** est proposée juste après.
+Quand vous touchez **Réparer** ou **Réautoriser**, un court guide s’ouvre
+par-dessus le sélecteur de fichiers. Il indique le quiz à retrouver, son dernier
+emplacement connu et ce qui se passe avec le fichier choisi. Cochez **Ne plus
+afficher ce message** quand vous n’en avez plus besoin.
+
+![Guide affiché par-dessus le sélecteur de fichiers, avec le nom du quiz à retrouver](assets-fr/picker-guide.png)
+
+### Le menu d’un quiz
+
+Touchez la ligne d’un quiz pour ouvrir son menu. Il ne propose que les actions
+utiles pour ce quiz :
+
+![Menu du quiz Demo avec Aperçu du quiz et Délier de ce signet](assets-fr/quiz-menu.png)
+
+| Action | Quand elle apparaît | Ce qu’elle fait |
+|---|---|---|
+| **Aperçu du quiz** | Le fichier du quiz peut être lu, y compris un quiz protégé par mot de passe (l’action suit alors **Déverrouiller**) | Ouvre l’aperçu du quiz. |
+| **Réparer**, **Réautoriser**, **Déverrouiller** ou **Nettoyer** | Le quiz demande votre attention | La même action que le bouton de la ligne. |
+| **Délier de ce signet** | Toujours | Retire toutes les questions de ce quiz du signet, après confirmation. **Annuler** est proposé juste après. |
+
+**Délier** et le bouton corbeille d’un quiz qui demande votre attention
+demandent d’abord une confirmation. L’avertissement indique combien de questions
+du quiz vont quitter le signet. Cochez la case confirmant que vous avez compris,
+puis touchez **Continuer**. **Abandonner** ne change rien. Si vous touchez
+**Annuler** juste après, le quiz reprend sa place dans la liste.
+
+![Avertissement avant de délier, avec le nombre de questions, le quiz et la case d’accord](assets-fr/unlink-warning.png)
+
+Délier un quiz des signets système **Skipped questions** ou **Weakness points**
+n’est pas définitif : ses questions peuvent revenir la prochaine fois que vous
+jouez au quiz et que vous les passez ou les ratez à nouveau.
+
+![Message après avoir délié un quiz de Skipped questions, avec Annuler](assets-fr/quiz-unlinked.png)
+
+Le bouton **Jouer** d’une ligne garde sa propre action : il lance le quiz tout
+de suite.
 
 Si vous réparez un quiz avec un fichier qui en est **une autre version**,
 QcmMaker indique combien de questions enregistrées ont été retrouvées ; les
@@ -169,16 +205,28 @@ réparation.
 Lorsque l’auteur d’un quiz le modifie et en supprime des questions, le signet
 garde ces questions. La ligne du quiz affiche alors **Quiz modifié** et indique
 combien de questions ne sont plus dans le quiz et combien restent jouables, par
-exemple « 1 question n’est plus dans le quiz · 13 jouables ».
+exemple « 1 question n’est plus dans le quiz · 14 jouables ».
+
+![Ligne Animal sounds avec l’étiquette Quiz modifié et le bouton balai avant Jouer](assets-fr/quiz-modified.png)
 
 - **Le quiz reste jouable.** Les questions disparues sont simplement ignorées.
 - **Rien n’est retiré automatiquement.** Le même fichier peut revenir dans une
   version plus ancienne où ces questions existent encore ; votre signet les
   garde jusqu’à ce que vous décidiez.
 - **Nettoyer**, le bouton rond en forme de balai placé juste avant **Jouer**,
-  retire les questions disparues du signet, et l’étiquette disparaît. L’action
-  **Annuler** est proposée juste après. Un appui long sur le bouton affiche son
-  nom.
+  retire les questions disparues du signet, et l’étiquette disparaît. Un appui
+  long sur le bouton affiche son nom.
+- **Nettoyer demande d’abord une confirmation.** Une mise en garde indique
+  combien de questions seront définitivement retirées du signet. Cochez la case
+  qui confirme que vous avez compris, puis touchez **Continuer**. **Abandonner**
+  ne change rien.
+
+  ![Mise en garde avant le nettoyage, avec le nombre de questions, le nom du quiz et la case à cocher](assets-fr/clean-up-warning.png)
+- **Le retrait est définitif** une fois disparu le message **Annuler** proposé
+  juste après. Si une ancienne version du fichier revient avec ces questions,
+  elles ne reviennent pas dans le signet.
+
+  ![Message après un nettoyage, avec Annuler](assets-fr/clean-up-undo.png)
 
 C’est surtout utile pour les signets système **Skipped questions** et
 **Weakness points**. Une question n’en sort que lorsque vous y répondez, et une

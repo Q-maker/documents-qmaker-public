@@ -113,6 +113,8 @@ mode **Examen** désactive l’option **Immédiate**.
 Si vous choisissez plusieurs quiz, le plus strict s’applique. Décochez ce quiz
 pour retrouver les autres options.
 
+![Affichage de la correction avec Immédiate verrouillée et une note sur Pet quiz, dont l’auteur n’affiche la correction qu’à la fin](assets-fr/session-author-correction.png)
+
 Faites défiler les réglages pour afficher le curseur du nombre de questions et
 l’option **Entrée intelligente**.
 
@@ -136,12 +138,12 @@ d’abord. Vous pouvez continuer avec le quiz disponible.
 Vous pouvez aussi partir d’un quiz : dans sa page d’aperçu, utilisez l’action de
 signet pour lister les signets qui contiennent des questions de ce quiz.
 
-![Liste des signets depuis l’aperçu](images/preview-bookmark-list.jpg)
+![Aperçu d’un quiz avec l’action de signet encadrée dans la barre du haut](assets-fr/preview-bookmark-action.png)
 
 Sélectionnez un ou plusieurs signets, puis touchez **Jouer** : seules les
 questions de ce quiz appartenant aux signets choisis sont jouées.
 
-![Choix des signets](images/bookmark-chooser.jpg)
+![Fenêtre Jouer mes signets avec Before the exam et Skipped questions](assets-fr/bookmark-chooser.png)
 
 ## Comprendre les avertissements
 

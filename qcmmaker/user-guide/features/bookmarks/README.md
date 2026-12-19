@@ -48,15 +48,17 @@ saved. Repeat the action on every question you want to keep.
 
 ### While playing in Challenge mode
 
-Use the bookmark action on the question screen to save the current question.
+When a question has been corrected, tap the bookmark icon at the bottom right
+of the screen to save it.
 
-![Add a question from Challenge mode](images/add-from-challenge.jpg)
+![Corrected question in Challenge mode with the bookmark icon at the bottom right](assets-en/add-from-challenge.png)
 
 ### During correction
 
-You can also add a question while reviewing the correction after a test.
+You can also add a question while reviewing the correction after a test: tap
+the bookmark icon in the top bar.
 
-![Add a question from correction](images/add-from-correction.jpg)
+![Correction review with the bookmark icon in the top bar](assets-en/add-from-correction.png)
 
 Correction is a good moment to bookmark questions you missed, skipped, or want
 to explain again before the next attempt.
@@ -68,8 +70,11 @@ The **Add to bookmark** dialog lists your bookmarks:
 1. Check every bookmark the question should belong to. A question can be in
    several bookmarks at once.
 2. Uncheck a bookmark to take the question out of it.
-3. No suitable bookmark yet? Use **Create bookmark**: give it a title and,
-   optionally, a description that reminds you of its purpose.
+3. No suitable bookmark yet? Tap **Add** a new entry (**Create bookmark** the
+   very first time): give it a title and, optionally, a description that
+   reminds you of its purpose.
+
+![Add to bookmark dialog with the Before the exam bookmark checked](assets-en/bookmark-adder.png)
 
 Once a question is saved, the bookmark is linked to the quiz it comes from. The
 same bookmark can receive questions from other quizzes later on.
@@ -140,10 +145,43 @@ quiz. **Unlock** lets you enter the password for a protected quiz.
 | **Access lost** | QcmMaker no longer has permission to read the file | **Re-allow**: select the quiz file again to restore access. |
 | **Password** | The quiz is protected | **Unlock**: enter the quiz password. |
 | **Quiz modified** | The quiz file changed since you bookmarked it: some of the bookmarked questions are no longer in it | Play: the questions still present are played. **Clean up** (broom button): remove the missing ones from the bookmark (see below). |
-| **No question left** | None of the bookmarked questions exists in the quiz anymore | Remove the quiz from the bookmark. |
+| **No question left** | None of the bookmarked questions exists in the quiz anymore | Remove the quiz from the bookmark (trash button). |
 
-You can also **remove** a quiz from the bookmark when you no longer need its
-questions; an **Undo** action is offered right after.
+When you tap **Repair** or **Re-allow**, a short guide opens over the file
+picker. It names the quiz to look for, its last known location, and what happens
+with the file you pick. Tick **Do not show this message again** once you no
+longer need it.
+
+![Guide over the file picker naming the quiz to find](assets-en/picker-guide.png)
+
+### The Quiz Menu
+
+Tap a quiz row to open its menu. It only shows the actions that make sense for
+that quiz:
+
+![Menu of the Demo quiz with Preview the quiz and Unlink from this bookmark](assets-en/quiz-menu.png)
+
+| Action | When it appears | What it does |
+|---|---|---|
+| **Preview the quiz** | The quiz file can be read, including a password-protected quiz (then listed right after **Unlock**) | Opens the quiz preview. |
+| **Repair**, **Re-allow**, **Unlock** or **Clean up** | The quiz needs attention | Same action as the button on the row. |
+| **Unlink from this bookmark** | Always | Removes all the questions of this quiz from the bookmark, after confirmation. **Undo** is offered right after. |
+
+**Unlink** and the trash button of a quiz that needs attention ask for
+confirmation first. The warning tells you how many questions of the quiz will
+leave the bookmark. Tick the box confirming you understand, then tap
+**Continue**. **Abandon** changes nothing. If you tap **Undo** right after, the
+quiz goes back to its place in the list.
+
+![Unlink warning naming the questions and the quiz, with the agreement box](assets-en/unlink-warning.png)
+
+Unlinking a quiz from the system bookmarks **Skipped questions** or **Weakness
+points** is not final: its questions can come back the next time you play the
+quiz and skip them or get them wrong again.
+
+![Snackbar after unlinking a quiz from Skipped questions, with Undo](assets-en/quiz-unlinked.png)
+
+The **Play** button of a row keeps its own action: it plays the quiz right away.
 
 When you repair a quiz with a file that is **another version** of it, QcmMaker
 tells you how many bookmarked questions were found; the missing ones are removed
@@ -156,15 +194,27 @@ Other quizzes of the bookmark stay playable while one of them needs repair.
 When the author of a quiz edits it and deletes some questions, the bookmark still
 holds those questions. The quiz row then shows **Quiz modified** and tells you
 how many questions are no longer in the quiz and how many can still be played,
-for example "1 question no longer in the quiz · 13 playable".
+for example "1 question no longer in the quiz · 14 playable".
+
+![Animal sounds row labeled Quiz modified, with the broom button before Play](assets-en/quiz-modified.png)
 
 - **The quiz stays playable.** The missing questions are simply skipped.
 - **Nothing is removed automatically.** The same file may come back in an older
   version where those questions still exist; your bookmark keeps them until you
   decide.
 - **Clean up**, the round broom button placed just before **Play**, removes the
-  missing questions from the bookmark, and the label disappears. **Undo** is
-  offered right after. Long-press the button to see its name.
+  missing questions from the bookmark, and the label disappears. Long-press the
+  button to see its name.
+- **Clean up asks for confirmation first.** A warning tells you how many
+  questions will be permanently removed from the bookmark. Tick the box
+  confirming you understand, then tap **Continue**. **Abandon** changes nothing.
+
+  ![Clean up warning naming the missing questions and the quiz, with the agreement box](assets-en/clean-up-warning.png)
+- **The removal is final** once the **Undo** message offered right after has
+  disappeared. If an older version of the file comes back with those questions,
+  they won't return to the bookmark.
+
+  ![Snackbar after a clean-up, with Undo](assets-en/clean-up-undo.png)
 
 This matters most for the system bookmarks **Skipped questions** and **Weakness
 points**. A question only leaves them when you answer it, and a question deleted
